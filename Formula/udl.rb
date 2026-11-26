@@ -1,17 +1,18 @@
 class Udl < Formula
   desc "Set up and sync local music libraries from SoundCloud and Spotify sources"
   homepage "https://github.com/adamhalama/music-library-sync"
-  version "0.2.0"
+  version "0.3.0"
+  depends_on "python@3.12"
   depends_on "scdl"
   depends_on "yt-dlp"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/adamhalama/music-library-sync/releases/download/v#{version}/udl-v#{version}-darwin-arm64.tar.gz"
-      sha256 "fab4bf14cc69f19731d25d8640b39a425da49a2973cf0db974147c2c6df7a47e"
+      sha256 "68549a1b7e25b03d1768eb8bd8f90d41bbd9a0e85e402dcd2b518a3ac7a4dce9"
     else
       url "https://github.com/adamhalama/music-library-sync/releases/download/v#{version}/udl-v#{version}-darwin-amd64.tar.gz"
-      sha256 "f191af7ec88776844dea82e7e6ed999694591eece5c6671a825c92e9e846eab5"
+      sha256 "8976370d7223db4b72ed1de042775030369ffcde6bf2423bb9f732412eef856c"
     end
   end
 
